@@ -9,8 +9,8 @@ import {
   TextureLoader,
 } from "three";
 import TWEEN from "@tweenjs/tween.js";
-import vertexBlackPlane from "./shaders/black_plane/vertex.vert";
-import fragmentBlackPlane from "./shaders/black_plane/fragment.frag";
+import vertexBlackPlane from "./shaders/black_plane/vertex.vert?raw";
+import fragmentBlackPlane from "./shaders/black_plane/fragment.frag?raw";
 import { startLoadingManger, scrollAvailable } from "./loadingManager";
 import { loadModels } from "./loaders";
 import { initEffectComposer } from "./postProcessing";
