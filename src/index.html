@@ -63,25 +63,23 @@
     }
 
     #steamBadge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
       max-width: 100%;
-      border-radius: 9999px;
-      text-decoration: none;
-      cursor: pointer;
+      color: white;
+      font-family: 'Roboto-Black', sans-serif;
+      font-size: clamp(1.5rem, 1.15rem + 1.5vw, 2.25rem);
+      line-height: 1.15;
       text-align: center;
+      text-decoration: none;
     }
 
-    #steamBadge_img {
-      display: inline-block;
-      box-sizing: border-box;
-      max-width: 100%;
-      padding: 0.85em 1.65em;
-      font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
-      line-height: 1.2;
-      border: 1px solid currentColor;
-      border-radius: 9999px;
-      background: #171d25;
-      color: white;
-      font-family: Roboto-Black, sans-serif;
+    #steamBadge:hover,
+    #steamBadge:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
     }
 
     #info_container {
@@ -145,9 +143,6 @@
         width: 40vw;
       }
 
-      #steamBadge_img {
-        width: min(74vw, 19rem);
-      }
     }
 
     #black-background {
@@ -431,7 +426,7 @@
       </div>
 
       <a id="steamBadge" href="https://store.steampowered.com/app/2878260/STARDUSTER/" target="_blank">
-        <span id="steamBadge_img">PLAY STARDUSTER</span>
+        PLAY STARDUSTER
       </a>
     </div>
     <footer class="footer" id="footer">
