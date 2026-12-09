@@ -68,9 +68,14 @@
     }
 
     #steamBadge_img {
-      width: 25vw;
-      align-items: center;
-      order: 1;
+      display: inline-block;
+      box-sizing: border-box;
+      padding: 0.8em 1.5em;
+      border: 1px solid currentColor;
+      border-radius: 4px;
+      background: #171d25;
+      color: white;
+      font-family: Roboto-Black, sans-serif;
     }
 
     #info_container {
@@ -383,7 +388,7 @@
 
       <li class="menu__item"><a class="menu__link" onclick=showVideo()>WATCH TRAILER</a></li>
       <li class="menu__sep"></li>
-      <li class="menu__item"><a class="menu__link" href="https://store.steampowered.com/app/2878260/STARDUSTER/" target="_blank"> ADD WISHLIST NOW</a></li>
+      <li class="menu__item"><a class="menu__link" href="https://store.steampowered.com/app/2878260/STARDUSTER/" target="_blank"> VIEW ON STEAM</a></li>
       <li class="menu__sep"></li>
 
       <li class="menu__item"><a class="menu__link" href="mailto:cobayaunchained@gmail.com" target="_blank">CONTACT</a>
@@ -397,8 +402,8 @@
       <a onclick=hideVideo() id="quitButton">
         <img type="image/svg+xml" src="/static/images/cross.svg" width="30px" height=auto />
       </a>
-      <iframe id="videoFrame"
-        src="https://www.youtube.com/embed/FFNNudhPFFk?modestbranding=1&amp;controls=1&amp;rel=0&amp;enablejsapi=1&amp;widgetid=9&amp;loop=1"
+      <iframe id="videoFrame" title="STARDUSTER official launch trailer"
+        src="https://www.youtube.com/embed/WqRH_Q9jGAY?rel=0&amp;enablejsapi=1"
         frameborder="0" allowfullscreen
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share">
       </iframe>
@@ -416,11 +421,11 @@
         <img id="starduster_logo_img" src="/static/images/Starduster_Logo_White.png" alt="Starduster" />
       </div>
       <div id="playDemoNow">
-        <p style="color:white;">ADD WISHLIST AND PLAY DEMO NOW</p>
+        <p style="color:white;">OUT NOW ON STEAM</p>
       </div>
 
       <a id="steamBadge" href="https://store.steampowered.com/app/2878260/STARDUSTER/" target="_blank">
-        <img id="steamBadge_img" src="/static/images/steam_wishlist.png" alt="SteamBadge" />
+        <span id="steamBadge_img">PLAY STARDUSTER</span>
       </a>
     </div>
     <footer class="footer" id="footer">
